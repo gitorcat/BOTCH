@@ -104,7 +104,7 @@
         "setup": false,
         "name": "Secretkeeper",
         "team": "outsider",
-        "ability": "When you die, that night an evil player learns this and, during the day, may visit the Storyteller for some advice to help them win."
+        "ability": "When you die, that night an evil player learns this & during the day may visit the Storyteller for some advice to help them win."
     },
     {
         "id": "rascal",
