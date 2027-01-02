@@ -98,13 +98,13 @@
         "firstNight": 0,
         "firstNightReminder": "",
         "otherNight": 41,
-        "otherNightReminder": "If the Secretkeeper has died: Wake an evil player, show them the 'This character selected you' card and the Secretkeeper token, then mark them with the 'Beans spilled' reminder.",
-        "reminders": ["Beans spilled"],
+        "otherNightReminder": "If the Secretkeeper has died: Wake an evil player, show them the 'This character selected you' card and the Secretkeeper token, then mark them with the 'Beans cooked' reminder.",
+        "reminders": ["Beans cooked", "Beans spilled"],
         "remindersGlobal": [],
         "setup": false,
         "name": "Secretkeeper",
         "team": "outsider",
-        "ability": "When you die, that night an evil player learns this & during the day may visit the Storyteller for some advice to help them win."
+        "ability": "When you die, that night an evil player learns this & once per game, during the day, may visit the Storyteller for some advice to help them win."
     },
     {
         "id": "rascal",
